@@ -1,3 +1,5 @@
+![Arquitetura AWS](arquitetura.png)
+
 # Otimização de Custos de Armazenamento e Tráfego de Dados na AWS Cloud
 
 **Cliente:** Distribuidora Farmacêutica (atacado/distribuição para farmácias)
